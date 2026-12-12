@@ -94,6 +94,7 @@
 </main>
 <footer><strong>Oneida Dart League</strong><span>Oneida, New York</span><span>© 2026 Oneida Dart League</span></footer>
 <script src="data.js"></script><script src="app.js"></script>
+
 <script>
 
 (function () {
@@ -116,33 +117,95 @@
         "2027-01-27"
     ];
 
-    function updateNextMatch() {
+    function updateNextMatch(data) {
         const now = new Date();
         const display = document.getElementById("next-match-date");
 
         if (!display) return;
 
-        const nextDate = matchDates
-            .map(date => new Date(date + "T19:00:00"))
-            .find(date => date > now);
+        const schedule = Array.isArray(data?.schedule)
+            ? data.schedule
+            : null;
 
-        if (!nextDate) {
-            display.textContent = "Regular season complete";
+        const regularDates = matchDates
+            .map((date, index) => ({
+                date: new Date(date + "T19:00:00"),
+                week: index + 1,
+                makeup: false
+            }))
+            .filter(match => match.date > now)
+            .filter(match => !schedule || schedule.some(game =>
+                Number(game.week) === match.week &&
+                !game.complete &&
+                !game.postponed
+            ));
+
+        const makeupDates = (schedule || [])
+            .filter(match =>
+                match.postponed &&
+                !match.complete &&
+                match.makeupDate
+            )
+            .map(match => ({
+                date: new Date(
+                    match.makeupDate + "T" +
+                    (match.makeupTime || "19:00") + ":00"
+                ),
+                makeup: true
+            }))
+            .filter(match => match.date > now);
+
+        const upcoming = [...regularDates, ...makeupDates]
+            .sort((a, b) => a.date - b.date);
+
+        const nextMatch = upcoming[0];
+
+        if (!nextMatch) {
+            const outstanding = schedule &&
+                schedule.some(match => !match.complete);
+
+            display.textContent = outstanding
+                ? "Outstanding matches — see schedule"
+                : "Regular season complete";
+
             return;
         }
 
-        const formattedDate = nextDate.toLocaleDateString("en-US", {
-            weekday: "long",
-            month: "long",
-            day: "numeric"
-        });
+        const formattedDate = nextMatch.date.toLocaleDateString(
+            "en-US", {
+                weekday: "long",
+                month: "long",
+                day: "numeric"
+            }
+        );
 
-        display.textContent = formattedDate + " • 7:00 PM";
+        const formattedTime = nextMatch.date.toLocaleTimeString(
+            "en-US", {
+                hour: "numeric",
+                minute: "2-digit"
+            }
+        );
+
+        display.textContent =
+            formattedDate + " • " + formattedTime +
+            (nextMatch.makeup ? " (Makeup)" : "");
     }
 
-    updateNextMatch();
+    updateNextMatch(null);
+
+    fetch("./league-data.json", { cache: "no-store" })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("League data unavailable");
+            }
+            return response.json();
+        })
+        .then(data => updateNextMatch(data))
+        .catch(() => updateNextMatch(null));
+
 })();
 
 </script>
+
 </body>
 </html>

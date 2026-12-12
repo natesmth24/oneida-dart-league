@@ -66,15 +66,82 @@ function renderLeague(data) {
     });
   }
 
+
   if (matchups) {
     matchups.innerHTML = "";
 
+    const pending = (data.schedule || [])
+      .filter(match => !match.complete);
+
+    const postponed = pending
+      .filter(match => match.postponed)
+      .sort((a, b) =>
+        (a.makeupDate || "9999-12-31").localeCompare(
+          b.makeupDate || "9999-12-31"
+        )
+      );
+
+    const regular = pending
+      .filter(match => !match.postponed)
+      .sort((a, b) => a.week - b.week);
+
+    const nextWeek = regular.length
+      ? regular[0].week
+      : null;
+
     const upcoming = data.schedule
-      ? data.schedule
-          .filter(match => !match.complete)
-          .sort((a, b) => a.week - b.week)
-          .slice(0, 3)
+      ? regular.filter(match => match.week === nextWeek)
       : (data.upcoming || []);
+
+    postponed.forEach(match => {
+      let makeupLabel = "Makeup date TBD";
+
+      if (match.makeupDate) {
+        const makeupDate = new Date(
+          match.makeupDate + "T" +
+          (match.makeupTime || "19:00") + ":00"
+        );
+
+        const formattedDate = makeupDate.toLocaleDateString(
+          "en-US", {
+            weekday: "long",
+            month: "long",
+            day: "numeric"
+          }
+        );
+
+        const formattedTime = makeupDate.toLocaleTimeString(
+          "en-US", {
+            hour: "numeric",
+            minute: "2-digit"
+          }
+        );
+
+        makeupLabel = formattedDate + " • " + formattedTime;
+
+        if (makeupDate < new Date()) {
+          makeupLabel += " — Results pending";
+        }
+      }
+
+      matchups.insertAdjacentHTML("beforeend", `
+        <article class="match-card"
+          style="border: 2px solid #eab308;">
+          <span style="color: #eab308; font-weight: bold;">
+            POSTPONED — WEEK ${escapeHTML(match.week)}
+          </span>
+          <span>Home</span>
+          <strong>${escapeHTML(match.home)}</strong>
+          <div class="vs">VS</div>
+          <strong>${escapeHTML(match.away)}</strong>
+          <span>Away</span>
+          <div style="color: #eab308; font-weight: bold;
+                      margin-top: 12px;">
+            ${escapeHTML(makeupLabel)}
+          </div>
+        </article>
+      `);
+    });
 
     upcoming.forEach(match => {
       matchups.insertAdjacentHTML("beforeend", `

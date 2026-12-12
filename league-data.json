@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:26:04.756400+00:00",
+  "updatedAt": "2026-12-12T18:21:41.196815+00:00",
   "latestWeek": 9,
   "standings": [
     {
@@ -58,7 +58,10 @@
       "away": "Uncle J's",
       "homeWins": 14,
       "awayWins": 5,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 1,
@@ -66,7 +69,10 @@
       "away": "Elks",
       "homeWins": 3,
       "awayWins": 16,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 1,
@@ -74,7 +80,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 6,
       "awayWins": 13,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 2,
@@ -82,7 +91,10 @@
       "away": "Pop-A-Top",
       "homeWins": 5,
       "awayWins": 14,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 2,
@@ -90,7 +102,10 @@
       "away": "Hotey",
       "homeWins": 18,
       "awayWins": 1,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 2,
@@ -98,7 +113,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 10,
       "awayWins": 9,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 3,
@@ -106,7 +124,10 @@
       "away": "Uncle J's",
       "homeWins": 19,
       "awayWins": 0,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 3,
@@ -114,7 +135,10 @@
       "away": "Pop-A-Top",
       "homeWins": 12,
       "awayWins": 7,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 3,
@@ -122,7 +146,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 11,
       "awayWins": 8,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 4,
@@ -130,7 +157,10 @@
       "away": "Elks",
       "homeWins": 0,
       "awayWins": 19,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 4,
@@ -138,7 +168,10 @@
       "away": "Uncle J's",
       "homeWins": 12,
       "awayWins": 7,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 4,
@@ -146,7 +179,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 13,
       "awayWins": 6,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 5,
@@ -154,7 +190,10 @@
       "away": "Elks",
       "homeWins": 1,
       "awayWins": 18,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 5,
@@ -162,7 +201,10 @@
       "away": "Pop-A-Top",
       "homeWins": 9,
       "awayWins": 10,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 5,
@@ -170,7 +212,10 @@
       "away": "Hotey",
       "homeWins": 9,
       "awayWins": 10,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 6,
@@ -178,7 +223,10 @@
       "away": "Pop-A-Top",
       "homeWins": 17,
       "awayWins": 2,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 6,
@@ -186,7 +234,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 11,
       "awayWins": 8,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 6,
@@ -194,7 +245,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 11,
       "awayWins": 8,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 7,
@@ -202,7 +256,10 @@
       "away": "Hotey",
       "homeWins": 6,
       "awayWins": 13,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 7,
@@ -210,7 +267,10 @@
       "away": "Uncle J's",
       "homeWins": 12,
       "awayWins": 7,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 7,
@@ -218,7 +278,10 @@
       "away": "Elks",
       "homeWins": 1,
       "awayWins": 18,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 8,
@@ -226,7 +289,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 6,
       "awayWins": 13,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 8,
@@ -234,7 +300,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 17,
       "awayWins": 2,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 8,
@@ -242,7 +311,10 @@
       "away": "Uncle J's",
       "homeWins": 12,
       "awayWins": 7,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 9,
@@ -250,7 +322,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 18,
       "awayWins": 1,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 9,
@@ -258,7 +333,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 10,
       "awayWins": 9,
-      "complete": true
+      "complete": true,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 9,
@@ -266,7 +344,10 @@
       "away": "Pop-A-Top",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": true,
+      "makeupDate": "2026-12-14",
+      "makeupTime": "19:00"
     },
     {
       "week": 10,
@@ -274,7 +355,10 @@
       "away": "Pop-A-Top",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 10,
@@ -282,7 +366,10 @@
       "away": "Hotey",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 10,
@@ -290,7 +377,10 @@
       "away": "Elks",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 11,
@@ -298,7 +388,10 @@
       "away": "Elks",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 11,
@@ -306,7 +399,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 11,
@@ -314,7 +410,10 @@
       "away": "Uncle J's",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 12,
@@ -322,7 +421,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 12,
@@ -330,7 +432,10 @@
       "away": "Hotey",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 12,
@@ -338,7 +443,10 @@
       "away": "Uncle J's",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 13,
@@ -346,7 +454,10 @@
       "away": "Hotey",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 13,
@@ -354,7 +465,10 @@
       "away": "Pop-A-Top",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 13,
@@ -362,7 +476,10 @@
       "away": "Elks",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 14,
@@ -370,7 +487,10 @@
       "away": "Uncle J's",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 14,
@@ -378,7 +498,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 14,
@@ -386,7 +509,10 @@
       "away": "Hi-Way Bowl 2",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 15,
@@ -394,7 +520,10 @@
       "away": "Hotey",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 15,
@@ -402,7 +531,10 @@
       "away": "Elks",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     },
     {
       "week": 15,
@@ -410,7 +542,10 @@
       "away": "Hi-Way Bowl 1",
       "homeWins": 0,
       "awayWins": 0,
-      "complete": false
+      "complete": false,
+      "postponed": false,
+      "makeupDate": null,
+      "makeupTime": null
     }
   ],
   "players": [

@@ -32,18 +32,71 @@ function renderSchedule(data) {
     heading.appendChild(make("span", "schedule-week-status", complete ? "Completed" : ""));
     section.appendChild(heading);
     const grid = make("div", "match-grid");
+
     for (const match of games) {
       const card = make("article", "match-card");
       const completed = match.complete === true;
+      const postponed = match.postponed === true && !completed;
+
       const homeScore = completed ? Number(match.homeWins) : null;
       const awayScore = completed ? Number(match.awayWins) : null;
+
+      if (postponed) {
+        card.style.border = "2px solid #eab308";
+
+        const status = make("span", "", "POSTPONED");
+        status.style.color = "#eab308";
+        status.style.fontWeight = "bold";
+        card.appendChild(status);
+      }
+
       card.appendChild(make("span", "", "HOME"));
       card.appendChild(teamRow(match.home, homeScore, completed && homeScore > awayScore));
       card.appendChild(make("div", "vs", "VS"));
       card.appendChild(teamRow(match.away, awayScore, completed && awayScore > homeScore));
       card.appendChild(make("span", "", "AWAY"));
+
+      if (postponed) {
+        let makeupLabel = "Makeup date TBD";
+
+        if (match.makeupDate) {
+          const makeupDate = new Date(
+            match.makeupDate + "T" +
+            (match.makeupTime || "19:00") + ":00"
+          );
+
+          const formattedDate = makeupDate.toLocaleDateString(
+            "en-US", {
+              weekday: "long",
+              month: "long",
+              day: "numeric"
+            }
+          );
+
+          const formattedTime = makeupDate.toLocaleTimeString(
+            "en-US", {
+              hour: "numeric",
+              minute: "2-digit"
+            }
+          );
+
+          makeupLabel = formattedDate + " • " + formattedTime;
+
+          if (makeupDate < new Date()) {
+            makeupLabel += " — Results pending";
+          }
+        }
+
+        const makeup = make("div", "", makeupLabel);
+        makeup.style.color = "#eab308";
+        makeup.style.fontWeight = "bold";
+        makeup.style.marginTop = "12px";
+        card.appendChild(makeup);
+      }
+
       grid.appendChild(card);
     }
+
     if (!games.length) grid.appendChild(make("p", "schedule-empty", "No matches scheduled."));
     section.appendChild(grid);
     container.appendChild(section);
