@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:33:07.082988+00:00",
+  "updatedAt": "2026-12-15T15:35:35.670649+00:00",
   "latestWeek": 9,
   "standings": [
     {
@@ -701,8 +701,8 @@
       "cricketWinPct": 75.0,
       "ppd": 21.14,
       "mpr": 1.86,
-      "highTons": 1,
-      "hatTricks": 4,
+      "highTons": 0,
+      "hatTricks": 3,
       "whiteHorses": 0
     },
     {
