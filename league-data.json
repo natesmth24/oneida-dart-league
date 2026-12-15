@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:21:41.196815+00:00",
+  "updatedAt": "2026-12-15T14:15:22.830653+00:00",
   "latestWeek": 9,
   "standings": [
     {
@@ -12,10 +12,10 @@
     },
     {
       "team": "Hotey",
-      "gameWins": 74,
-      "gameLosses": 78,
+      "gameWins": 83,
+      "gameLosses": 88,
       "matchWins": 6,
-      "matchLosses": 2,
+      "matchLosses": 3,
       "seed": 2
     },
     {
@@ -27,12 +27,20 @@
       "seed": 3
     },
     {
+      "team": "Pop-A-Top",
+      "gameWins": 69,
+      "gameLosses": 102,
+      "matchWins": 4,
+      "matchLosses": 5,
+      "seed": 4
+    },
+    {
       "team": "Hi-Way Bowl 2",
       "gameWins": 67,
       "gameLosses": 104,
       "matchWins": 2,
       "matchLosses": 7,
-      "seed": 4
+      "seed": 5
     },
     {
       "team": "Uncle J's",
@@ -40,14 +48,6 @@
       "gameLosses": 110,
       "matchWins": 2,
       "matchLosses": 7,
-      "seed": 5
-    },
-    {
-      "team": "Pop-A-Top",
-      "gameWins": 59,
-      "gameLosses": 93,
-      "matchWins": 3,
-      "matchLosses": 5,
       "seed": 6
     }
   ],
@@ -342,10 +342,10 @@
       "week": 9,
       "home": "Hotey",
       "away": "Pop-A-Top",
-      "homeWins": 0,
-      "awayWins": 0,
-      "complete": false,
-      "postponed": true,
+      "homeWins": 9,
+      "awayWins": 10,
+      "complete": true,
+      "postponed": false,
       "makeupDate": "2026-12-14",
       "makeupTime": "19:00"
     },
@@ -553,11 +553,11 @@
       "name": "Nate",
       "type": "Roster",
       "rosterTeam": "Pop-A-Top",
-      "matches": 7,
-      "win501Pct": 57.14,
-      "cricketWinPct": 42.86,
-      "ppd": 19.32,
-      "mpr": 1.98,
+      "matches": 8,
+      "win501Pct": 50.0,
+      "cricketWinPct": 50.0,
+      "ppd": 19.52,
+      "mpr": 1.96,
       "highTons": 0,
       "hatTricks": 8,
       "whiteHorses": 0
@@ -566,11 +566,11 @@
       "name": "Dean",
       "type": "Roster",
       "rosterTeam": "Pop-A-Top",
-      "matches": 8,
-      "win501Pct": 37.5,
-      "cricketWinPct": 37.5,
-      "ppd": 15.26,
-      "mpr": 1.94,
+      "matches": 9,
+      "win501Pct": 44.44,
+      "cricketWinPct": 33.33,
+      "ppd": 15.15,
+      "mpr": 1.91,
       "highTons": 0,
       "hatTricks": 0,
       "whiteHorses": 0
@@ -579,11 +579,11 @@
       "name": "Justin",
       "type": "Roster",
       "rosterTeam": "Pop-A-Top",
-      "matches": 8,
-      "win501Pct": 12.5,
-      "cricketWinPct": 25.0,
-      "ppd": 14.22,
-      "mpr": 1.77,
+      "matches": 9,
+      "win501Pct": 11.11,
+      "cricketWinPct": 33.33,
+      "ppd": 14.25,
+      "mpr": 1.76,
       "highTons": 0,
       "hatTricks": 0,
       "whiteHorses": 0
@@ -696,11 +696,11 @@
       "name": "Buzzy",
       "type": "Roster",
       "rosterTeam": "Hotey",
-      "matches": 7,
-      "win501Pct": 71.43,
-      "cricketWinPct": 71.43,
-      "ppd": 19.69,
-      "mpr": 1.87,
+      "matches": 8,
+      "win501Pct": 75.0,
+      "cricketWinPct": 75.0,
+      "ppd": 21.14,
+      "mpr": 1.86,
       "highTons": 1,
       "hatTricks": 2,
       "whiteHorses": 0
@@ -735,11 +735,11 @@
       "name": "Bryan",
       "type": "Roster",
       "rosterTeam": "Hotey",
-      "matches": 6,
-      "win501Pct": 50.0,
-      "cricketWinPct": 50.0,
-      "ppd": 16.32,
-      "mpr": 2.15,
+      "matches": 7,
+      "win501Pct": 57.14,
+      "cricketWinPct": 57.14,
+      "ppd": 16.3,
+      "mpr": 2.03,
       "highTons": 0,
       "hatTricks": 1,
       "whiteHorses": 0
@@ -748,10 +748,10 @@
       "name": "Tim",
       "type": "Roster",
       "rosterTeam": "Hotey",
-      "matches": 8,
-      "win501Pct": 62.5,
-      "cricketWinPct": 37.5,
-      "ppd": 18.49,
+      "matches": 9,
+      "win501Pct": 55.56,
+      "cricketWinPct": 33.33,
+      "ppd": 18.1,
       "mpr": 1.46,
       "highTons": 0,
       "hatTricks": 0,
@@ -917,11 +917,11 @@
       "name": "Rob",
       "type": "Sub",
       "rosterTeam": "Multiple / Sub",
-      "matches": 2,
-      "win501Pct": 100.0,
-      "cricketWinPct": 50.0,
-      "ppd": 10.53,
-      "mpr": 2.1,
+      "matches": 3,
+      "win501Pct": 66.67,
+      "cricketWinPct": 33.33,
+      "ppd": 13.27,
+      "mpr": 1.83,
       "highTons": 0,
       "hatTricks": 0,
       "whiteHorses": 0
@@ -938,10 +938,29 @@
       "highTons": 0,
       "hatTricks": 0,
       "whiteHorses": 0
+    },
+    {
+      "name": "Chuck",
+      "type": "Sub",
+      "rosterTeam": "Multiple / Sub",
+      "matches": 1,
+      "win501Pct": 100.0,
+      "cricketWinPct": 0.0,
+      "ppd": 20.88,
+      "mpr": 1.73,
+      "highTons": 0,
+      "hatTricks": 0,
+      "whiteHorses": 0
     }
   ],
   "weeklyLeaders": {
     "PPD": [
+      {
+        "place": 1,
+        "name": "Buzzy",
+        "team": "Hotey",
+        "score": 31.31
+      },
       {
         "place": 1,
         "name": "Gill",
@@ -949,16 +968,10 @@
         "score": 31.31
       },
       {
-        "place": 2,
+        "place": 3,
         "name": "Jeff",
         "team": "Uncle J's",
         "score": 26.37
-      },
-      {
-        "place": 3,
-        "name": "Jim",
-        "team": "Hi-Way Bowl 1",
-        "score": 24.11
       }
     ],
     "MPR": [
